@@ -10,6 +10,11 @@ oploverz.how##div.blox.mlb.kln:nth-child(5)
 oploverz.how##div#content > div.wrapper > div.postbody:nth-child(2) > div.kln:first-child
 oploverz.how##div#post-13353 > div.megavid:nth-child(2) > div.mvelement > div.kln:nth-child(2)
 oploverz.how##div#post-13353 > div.megavid:nth-child(2) > div.mvelement > div.kln:nth-child(7)
+oploverz.how###teaser3 > div:first-child
+oploverz.how###teaser3
+oploverz.how###sgpb-popup-dialog-main-div-wrapper
+##.sgpb-theme-6-overlay, .sgpb-popup-overlay-11529, .sgpb-popup-overlay
 
 ! ----------------------------------------
 ! End of list
+
