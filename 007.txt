@@ -13,8 +13,9 @@ oploverz.how##div#post-13353 > div.megavid:nth-child(2) > div.mvelement > div.kl
 oploverz.how###teaser3 > div:first-child
 oploverz.how###teaser3
 oploverz.how###sgpb-popup-dialog-main-div-wrapper
-##.sgpb-theme-6-overlay, .sgpb-popup-overlay-11529, .sgpb-popup-overlay
+oploverz.how##.sgpb-theme-6-overlay, .sgpb-popup-overlay-11529, .sgpb-popup-overlay
 
 ! ----------------------------------------
 ! End of list
+
 
